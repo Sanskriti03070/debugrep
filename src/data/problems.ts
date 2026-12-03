@@ -1,12 +1,16 @@
 // PUBLIC FILE: Ye browser mein jayega, isliye isme koi bhi hidden test ya answer nahi rakhna hai!
 
-export interface Problem {
-  id: string;
-  title: string;
-  difficulty: "Easy" | "Medium" | "Hard";
-  description: string;
-  files: Record<string, string>; // Virtual File System (nested folder paths as keys)
-}
+//export interface Problem {
+ // id: string;
+  //title: string;
+  //difficulty: "Easy" | "Medium" | "Hard";
+  //description: string;
+  //files: Record<string, string>; // Virtual File System (nested folder paths as keys)
+//removed the above commented code and replaced it with the following import statement to use the Problem interface from the types/problem.ts file
+//types/problem.ts defines what a problem looks like, while data/problems.ts contains the actual problems.
+
+//This allows our AI module to understand the repository structure without depending on the module containing all our assessment data.
+import type { Problem } from "@/types/problem";
 
 export const PROBLEMS: Problem[] = [
   {
